@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-24T21:38:48 PST" name="LoginSuite" finished-at="2026-05-24T21:38:51 PST" duration-ms="3702">
+    <groups>
+    </groups>
+    <test started-at="2026-05-24T21:38:48 PST" name="LoginTests" finished-at="2026-05-24T21:38:51 PST" duration-ms="3702">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@13c9d689]" started-at="2026-05-24T21:38:48 PST" name="setUp" finished-at="2026-05-24T21:38:50 PST" duration-ms="2065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin(java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@13c9d689]" started-at="2026-05-24T21:38:50 PST" name="testValidLogin" finished-at="2026-05-24T21:38:51 PST" duration-ms="1582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin@yourstore.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@13c9d689]" started-at="2026-05-24T21:38:51 PST" name="tearDown" finished-at="2026-05-24T21:38:51 PST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- LoginTests -->
+  </suite> <!-- LoginSuite -->
+</testng-results>
